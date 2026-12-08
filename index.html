@@ -3,157 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://ferb22.github.io/">
-  <title>Universo Lignum — Biblioteca de historias de fantasía épica | Fernando Barra</title>
-
-  <!-- Favicon Oficial Universo Lignum en la raíz del subdominio ferb22.github.io -->
-  <link rel="icon" type="image/png" sizes="192x192" href="https://ferb22.github.io/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="https://ferb22.github.io/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="https://ferb22.github.io/favicon-48x48.png">
-  <link rel="shortcut icon" href="https://ferb22.github.io/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="https://ferb22.github.io/apple-touch-icon.png">
-
-  <!-- Meta Tags SEO y Open Graph -->
-  <meta name="description" content="Portal oficial de Universo Lignum: saga literaria de fantasía épica creada por el escritor chileno Fernando Barra. Lee gratis novelas, cuentos completos y el archivo canónico.">
-  <meta name="author" content="Fernando Barra">
-  <meta property="og:site_name" content="Universo Lignum">
-  <meta property="og:title" content="Universo Lignum — Biblioteca de historias de fantasía épica">
-  <meta property="og:description" content="Saga literaria de fantasía épica creada por Fernando Barra. Accede a la biblioteca oficial de novelas, cuentos y crónicas.">
-  <meta property="og:url" content="https://ferb22.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ferb22.github.io/universo-lignum/public/og-cover.png">
-
-  <!-- Datos estructurados Google (Site Name oficial del subdominio ferb22.github.io) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Universo Lignum",
-    "alternateName": ["Lignum", "Biblioteca Universo Lignum"],
-    "url": "https://ferb22.github.io/"
-  }
-  </script>
-
+  <meta name="description" content="Portafolio personal de FerB22: proyectos en Dart, Kotlin, C#, TypeScript y desarrollo web.">
+  <title>FerB22 — Portafolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      background-color: #07090D;
-      background-image:
-        radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.12) 0%, transparent 60%),
-        radial-gradient(circle at 20% 80%, rgba(82, 183, 136, 0.08) 0%, transparent 55%);
-      color: #F8F6F0;
-      font-family: 'Lora', Georgia, serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .portal-card {
-      max-width: 640px;
-      width: 100%;
-      background: rgba(14, 18, 27, 0.78);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1.5px solid rgba(212, 175, 55, 0.28);
-      border-radius: 20px;
-      padding: 44px 34px;
-      text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-    }
-    .portal-badge {
-      display: inline-block;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-      color: #F3E5AB;
-      background: rgba(212, 175, 55, 0.14);
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      border-radius: 9999px;
-      padding: 6px 16px;
-      margin-bottom: 22px;
-    }
-    .portal-logo {
-      width: 84px;
-      height: 84px;
-      border-radius: 18px;
-      margin: 0 auto 20px auto;
-      display: block;
-      box-shadow: 0 0 24px rgba(212, 175, 55, 0.25);
-    }
-    h1 {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(2rem, 4.5vw, 2.75rem);
-      font-weight: 800;
-      letter-spacing: 2.5px;
-      color: #D4AF37;
-      margin-bottom: 14px;
-    }
-    .portal-desc {
-      font-size: 1.1rem;
-      line-height: 1.85;
-      color: #CBD5E1;
-      margin-bottom: 30px;
-    }
-    .portal-cta {
-      display: inline-block;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      color: #07090D;
-      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 100%);
-      padding: 14px 30px;
-      border-radius: 12px;
-      text-decoration: none;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
-    }
-    .portal-cta:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.45);
-    }
-    .portal-links {
-      margin-top: 28px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px 18px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.85rem;
-    }
-    .portal-links a {
-      color: #94A3B8;
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .portal-links a:hover { color: #F3E5AB; }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="portal-card">
-    <span class="portal-badge">Portal oficial · Fernando Barra</span>
-    <img src="https://ferb22.github.io/favicon-192x192.png" alt="Logotipo de Universo Lignum" class="portal-logo">
-    <h1>Universo Lignum</h1>
-    <p class="portal-desc">
-      Saga literaria de fantasía épica escrita por el autor chileno Fernando Barra. Explora novelas, cuentos completos, fábulas morales y el archivo canónico del mundo.
-    </p>
-    <a href="https://ferb22.github.io/universo-lignum/" class="portal-cta">Entrar a la biblioteca oficial</a>
-    <nav class="portal-links" aria-label="Accesos directos">
-      <a href="https://ferb22.github.io/universo-lignum/getting-to-know/">Getting to Know</a>
-      <a href="https://ferb22.github.io/universo-lignum/forgotten-sword/">Forgotten Sword</a>
-      <a href="https://ferb22.github.io/universo-lignum/ruk-el-heroe/">Ruk el Héroe</a>
-      <a href="https://ferb22.github.io/universo-lignum/la-piedra-sin-pulir/">La Piedra sin Pulir</a>
-      <a href="https://ferb22.github.io/universo-lignum/sangre-y-cadaveres/">Sangre y Cadáveres</a>
-      <a href="https://ferb22.github.io/universo-lignum/saber-del-mundo/">El saber del mundo</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>FerB22</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Presentación</a></li>
+        <li><a href="#estadisticas">Estadísticas</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
     </nav>
+  </header>
+
+  <main>
+    <!-- Banner personalizado y presentación -->
+    <section id="inicio" class="hero">
+      <div class="hero-banner" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-profile">
+          <img
+            id="gh-avatar"
+            class="avatar"
+            src="https://github.com/FerB22.png"
+            alt="Avatar de FerB22"
+            width="128"
+            height="128"
+          >
+          <div class="hero-text">
+            <span class="badge-status">Disponible para nuevos proyectos</span>
+            <h1>Hola, soy <span class="accent">FerB22</span></h1>
+            <p class="hero-subtitle">
+              Desarrollador enfocado en aplicaciones móviles, herramientas de escritorio ligeras
+              y utilidades web. Me apasiona construir software rápido, limpio y práctico en
+              <strong>Dart</strong>, <strong>Kotlin</strong>, <strong>C#</strong> y <strong>TypeScript</strong>.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a class="btn btn-secondary" href="https://github.com/FerB22" target="_blank" rel="noopener noreferrer">
+                Perfil de GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <ul class="stack-pills" aria-label="Tecnologías principales">
+          <li>Dart / Flutter</li>
+          <li>Kotlin / Android</li>
+          <li>C# / WPF</li>
+          <li>TypeScript</li>
+          <li>HTML &amp; CSS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Tarjetas de estadísticas -->
+    <section id="estadisticas" class="section container">
+      <div class="section-header">
+        <h2>Estadísticas de GitHub</h2>
+        <p>Datos actualizados automáticamente desde la API pública de GitHub.</p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Repositorios públicos</span>
+          <strong class="stat-value" id="stat-repos">33</strong>
+          <span class="stat-meta">Proyectos y utilidades</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Lenguajes destacados</span>
+          <strong class="stat-value" id="stat-langs">5</strong>
+          <span class="stat-meta">Dart, Kotlin, C#, TS, HTML</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Estrellas recibidas</span>
+          <strong class="stat-value" id="stat-stars">—</strong>
+          <span class="stat-meta">En repositorios públicos</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Seguidores</span>
+          <strong class="stat-value" id="stat-followers">0</strong>
+          <span class="stat-meta">Comunidad en GitHub</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proyectos personales -->
+    <section id="proyectos" class="section container">
+      <div class="section-header">
+        <h2>Proyectos personales</h2>
+        <p>Selección de aplicaciones y herramientas desarrolladas recientemente.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="lang-tag lang-csharp">C# / WPF</span>
+            <span class="project-type">Escritorio</span>
+          </div>
+          <h3>adb-wireless-transfer</h3>
+          <p>
+            Suite ligera en C# y WPF para compilar, transferir e instalar archivos APK
+            en dispositivos Android por Wi-Fi sin cables.
+          </p>
+          <a class="project-link" href="https://github.com/FerB22/adb-wireless-transfer" target="_blank" rel="noopener noreferrer">
+            Ver repositorio →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="lang-tag lang-ts">TypeScript</span>
+            <span class="project-type">Utilidad</span>
+          </div>
+          <h3>MarkMorph</h3>
+          <p>
+            Conversor universal orientado a Markdown para transformar documentos y contenido
+            de forma rápida y estructurada.
+          </p>
+          <a class="project-link" href="https://github.com/FerB22/MarkMorph" target="_blank" rel="noopener noreferrer">
+            Ver repositorio →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="lang-tag lang-kotlin">Kotlin</span>
+            <span class="project-type">Android</span>
+          </div>
+          <h3>Reloj-FB</h3>
+          <p>
+            Aplicación minimalista de alarmas y temporizadores diseñada para Android
+            con enfoque en simplicidad y respuesta rápida.
+          </p>
+          <a class="project-link" href="https://github.com/FerB22/Reloj-FB" target="_blank" rel="noopener noreferrer">
+            Ver repositorio →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="lang-tag lang-dart">Dart</span>
+            <span class="project-type">Móvil</span>
+          </div>
+          <h3>diccionario-espanol-fb</h3>
+          <p>
+            Aplicación de consulta lexicográfica en español construida con Dart,
+            pensada para búsquedas ágiles y lectura clara.
+          </p>
+          <a class="project-link" href="https://github.com/FerB22/diccionario-espanol-fb" target="_blank" rel="noopener noreferrer">
+            Ver repositorio →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="lang-tag lang-html">HTML</span>
+            <span class="project-type">Web</span>
+          </div>
+          <h3>universo-lignum</h3>
+          <p>
+            Proyecto web dedicado a la exploración y presentación visual del universo Lignum.
+          </p>
+          <a class="project-link" href="https://github.com/FerB22/universo-lignum" target="_blank" rel="noopener noreferrer">
+            Ver repositorio →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Enlaces de contacto -->
+    <section id="contacto" class="section container">
+      <div class="contact-box">
+        <div>
+          <h2>Enlaces de contacto</h2>
+          <p>
+            ¿Tienes una idea, una colaboración o simplemente quieres saludar?
+            Puedes encontrarme en cualquiera de estos canales.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <a class="contact-btn" href="https://github.com/FerB22" target="_blank" rel="noopener noreferrer">
+            GitHub (@FerB22)
+          </a>
+          <a class="contact-btn" href="https://www.instagram.com/herr_ferb/?hl=es-la" target="_blank" rel="noopener noreferrer">
+            Instagram (@herr_ferb)
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FerB22 · Publicado en GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
